@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>AgentCore.Prompts.Mustache</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\core\AgentCore\AgentCore.csproj" />
+    <PackageReference Include="Stubble.Core" />
+  </ItemGroup>
+
+</Project>

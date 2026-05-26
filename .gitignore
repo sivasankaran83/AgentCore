@@ -1,0 +1,30 @@
+## .NET
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+nuget.config.local
+
+## Rider
+.idea/
+
+## macOS
+.DS_Store
+
+## Test results
+TestResults/
+coverage/
+*.trx
+
+## Secrets
+appsettings.*.local.json
+secrets.json

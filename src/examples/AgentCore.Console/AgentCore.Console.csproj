@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>AgentCore.Console</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\core\AgentCore\AgentCore.csproj" />
+    <ProjectReference Include="..\..\defaults\AgentCore.Hosting\AgentCore.Hosting.csproj" />
+    <ProjectReference Include="..\..\defaults\AgentCore.Tracing.InMemory\AgentCore.Tracing.InMemory.csproj" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+  </ItemGroup>
+
+</Project>

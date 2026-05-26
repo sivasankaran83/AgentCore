@@ -1,0 +1,59 @@
+<Project>
+
+  <!-- Central Package Management: https://learn.microsoft.com/en-us/nuget/consume-packages/central-package-management
+       All PackageReference elements in .csproj files must omit the Version attribute.
+       Versions are set here once and apply across the entire repository. -->
+
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <!-- Microsoft.Extensions.AI -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.Extensions.AI.Abstractions"           Version="9.5.0" />
+    <PackageVersion Include="Microsoft.Extensions.AI.OpenAI"                 Version="9.5.0" />
+  </ItemGroup>
+
+  <!-- Microsoft.Extensions -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.Extensions.Caching.Abstractions"      Version="10.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="10.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting"                   Version="10.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Http"                      Version="10.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions"      Version="10.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Resilience"                Version="9.5.0" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authorization.Abstractions" Version="10.0.0" />
+  </ItemGroup>
+
+  <!-- Data -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.Data.Sqlite"                          Version="9.0.5" />
+    <PackageVersion Include="StackExchange.Redis"                            Version="2.8.41" />
+  </ItemGroup>
+
+  <!-- Prompts -->
+  <ItemGroup>
+    <PackageVersion Include="Stubble.Core"                                   Version="1.4.2" />
+  </ItemGroup>
+
+  <!-- OpenTelemetry -->
+  <ItemGroup>
+    <PackageVersion Include="OpenTelemetry"                                  Version="1.10.0" />
+    <PackageVersion Include="OpenTelemetry.Extensions.Hosting"               Version="1.10.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore"       Version="1.10.1" />
+  </ItemGroup>
+
+  <!-- Analyzers -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.VisualStudio.Threading.Analyzers"    Version="17.14.15" />
+  </ItemGroup>
+
+  <!-- Test -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.NET.Test.Sdk"                         Version="17.14.1" />
+    <PackageVersion Include="Shouldly"                                       Version="4.2.1" />
+    <PackageVersion Include="xunit"                                          Version="2.9.3" />
+    <PackageVersion Include="xunit.runner.visualstudio"                      Version="2.8.3" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>AgentCore.Templates</RootNamespace>
+    <PackageType>Template</PackageType>
+  </PropertyGroup>
+
+  <!-- dotnet new template pack - install: dotnet new install AgentCore.Templates -->
+  <!-- Templates: agentcore-solution, agentcore-agent, agentcore-worker, agentcore-host -->
+
+</Project>

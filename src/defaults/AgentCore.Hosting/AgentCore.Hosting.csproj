@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>AgentCore.Hosting</RootNamespace>
+    <AssemblyName>AgentCore.Hosting</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\core\AgentCore\AgentCore.csproj" />
+    <ProjectReference Include="..\AgentCore.Routing.Centralized\AgentCore.Routing.Centralized.csproj" />
+    <ProjectReference Include="..\AgentCore.Durability.InMemory\AgentCore.Durability.InMemory.csproj" />
+    <ProjectReference Include="..\AgentCore.State.InMemory\AgentCore.State.InMemory.csproj" />
+    <ProjectReference Include="..\AgentCore.Streaming.InMemory\AgentCore.Streaming.InMemory.csproj" />
+    <ProjectReference Include="..\AgentCore.Eventing.InMemory\AgentCore.Eventing.InMemory.csproj" />
+    <ProjectReference Include="..\AgentCore.Cognitive.InMemory\AgentCore.Cognitive.InMemory.csproj" />
+    <ProjectReference Include="..\AgentCore.Context.Compaction\AgentCore.Context.Compaction.csproj" />
+    <ProjectReference Include="..\AgentCore.Prompts.Mustache\AgentCore.Prompts.Mustache.csproj" />
+    <ProjectReference Include="..\AgentCore.Telemetry.InMemory\AgentCore.Telemetry.InMemory.csproj" />
+    <ProjectReference Include="..\AgentCore.HumanInTheLoop.Console\AgentCore.HumanInTheLoop.Console.csproj" />
+    <ProjectReference Include="..\AgentCore.Tracing.InMemory\AgentCore.Tracing.InMemory.csproj" />
+  </ItemGroup>
+
+</Project>
